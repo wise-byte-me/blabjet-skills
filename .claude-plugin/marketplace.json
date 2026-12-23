@@ -1,0 +1,12 @@
+{
+  "name": "blabjet-skills",
+  "owner": { "name": "Tim Wise, DBA WiseAI.agency", "url": "https://www.blabjet.com" },
+  "plugins": [
+    {
+      "name": "blabjet-skills",
+      "source": "./",
+      "description": "Write, grade, repurpose, design, schedule and automate social posts through your BlabJet account."
+    }
+  ],
+  "metadata": { "description": "BlabJet Skills: plug your AI agent into BlabJet." }
+}

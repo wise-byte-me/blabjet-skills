@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "blabjet": {
+      "type": "http",
+      "url": "https://www.blabjet.com/mcp",
+      "headers": { "blabjet-api-key": "${BLABJET_API_KEY}" }
+    }
+  }
+}

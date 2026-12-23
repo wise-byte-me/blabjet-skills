@@ -1,0 +1,11 @@
+{
+  "name": "blabjet-skills",
+  "version": "1.0.0",
+  "description": "Plug your AI agent into BlabJet: write, grade, repurpose, design, schedule and automate social posts through your BlabJet account.",
+  "author": { "name": "Tim Wise, DBA WiseAI.agency", "url": "https://www.blabjet.com" },
+  "homepage": "https://www.blabjet.com",
+  "repository": "https://github.com/wise-byte-me/blabjet-skills",
+  "license": "MIT",
+  "keywords": ["social media", "scheduling", "content", "blabjet", "mcp"],
+  "skills": "./skills/"
+}
