@@ -5,10 +5,22 @@ description: Help with BlabJet videos: clips from a long video, editing a raw ta
 
 # Video studio
 
-BlabJet's video tools run in the app, where the user reviews and approves each video before credits are spent:
-https://www.blabjet.com/app/video
+The agent can run the video studio directly. Every video is planned for free first, and credits are spent only when the user says yes to the cost.
 
-- **Clips from a long video**, **Edit my video**, **Faceless video**, **AI avatar video** and **Translate this video** are all there. Point the user to the right one and offer to write the script or topic for them first (skills/post-writer, skills/viral-hooks).
+1. `blabjet_video_options` for the choices and prices; `blabjet_list_styles` for saved styles and the 22 Looks (ids like `look:comic`).
+2. Upload footage or a photo with `blabjet_create_presigned_upload_url`.
+3. `blabjet_create_video` with the kind:
+   - `talking-head`: the user's own raw take (sourceUrl). BlabJet cuts pauses, fillers and retakes.
+   - `clips`: a long video (sourceUrl) cut into short clips.
+   - `faceless`: a topic; BlabJet writes, voices and illustrates it.
+   - `avatar`: a photo of the user (sourceUrl) plus a topic or exact script. Set `consent: true` only after the user confirms the photo is them or they have permission.
+   Add `styleId` to use a saved style.
+4. Poll `blabjet_get_video` every 15 seconds until status is `review`. Show the plan and the `cost` in credits, and ask "Make it for N credits?"
+5. On yes, `blabjet_make_video`, then poll until `done` and share the link. If the quality check failed, say what it found.
+6. `blabjet_translate_video` (a finished video and a language) makes a translated copy; it also stops at review with a cost.
+7. To copy the look of a reel the user loves, upload it (or a screenshot) and call `blabjet_copy_video_style`. To make a style the default, `blabjet_set_default_style` after a yes.
+
+Fine edits (cutting single sentences, changing words on screen) are easiest in the app: https://www.blabjet.com/app/video
 - For pictures, carousels and narrated slideshows the agent can work directly:
   1. `blabjet_list_design_templates` (search, for example, "carousel", "quote", "slideshow").
   2. `blabjet_create_design` with the template id and either inputs or a prompt. Tell the user if the template uses credits (AI images do) and wait for yes.

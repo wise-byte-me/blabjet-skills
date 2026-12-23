@@ -17,3 +17,5 @@ Score each part from 1 to 10, then a weighted total:
 | Fit | 10% | Right length, format and call to action for the network |
 
 Rules: a 7 is good, an 8 is strong, nothing gets a 10. Give the total with one decimal, the three biggest fixes in one line each, and quote the line each fix is about. Don't rewrite the post unless asked.
+
+To use BlabJet's own grader (same scorecard as the app, free), call `blabjet_grade_post` with the text and network and report its score and fixes.

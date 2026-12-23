@@ -10,6 +10,8 @@ Nothing to install on your computer. BlabJet runs in your browser; these skills 
 2. Press **Create key** and copy the key. It's shown once.
 3. Keep the key out of chats. Put it where your agent's settings ask for it.
 
+A key belongs to one brand. If you run several brands, make a key in each and connect each one.
+
 The BlabJet MCP server is at `https://www.blabjet.com/mcp`. It takes your key in the `blabjet-api-key` header (or `Authorization: Bearer <key>`).
 
 ## Install
@@ -36,6 +38,10 @@ Then say **"set up BlabJet"**. Your agent checks the connection and lists your a
 | `turn this into posts: <link>` | Reads a video, article or PDF and writes a post for each network |
 | `plan my week` | Seven days of posts from one source, then schedules them when you say yes |
 | `schedule these` | Puts drafts on your calendar, or in your next free weekly slots |
+| `make a faceless video about <topic>` | Plans it free, shows the credit cost, makes it when you say yes |
+| `make an avatar video from my photo` | Your photo talks your script, with captions and your style |
+| `translate my last video into Spanish` | A translated copy, re-voiced and lip-synced |
+| `copy the style of this reel` | Saves the look of a reel you love as your video style |
 | `make a quote card that says <text>` | Makes the visual from a BlabJet template |
 | `set up comment-to-DM for <keyword>` | Builds the automation and turns it on when you say yes |
 | `how did my posts do this week?` | Reads your top posts and tells you what to do next |

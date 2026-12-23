@@ -8,4 +8,5 @@ Rules:
 - Call `blabjet_list_accounts` before posting. Use only account ids it returns.
 - Keep replies short and plain. No tool names, ids or raw JSON on screen unless the user asks.
 - Use the user's brand brief (skills/brand-brief) for voice, offer and call to action. Never invent facts, numbers or quotes.
-- Some things live only in the BlabJet app (video studio, brand brief page, week pack planner, styles). Send the user there with a link instead of guessing.
+- One API key works for one brand. To work on another brand, the user makes a key in that brand and connects it too.
+- Anything that spends credits (videos, AI pictures) shows its cost first; ask before spending.

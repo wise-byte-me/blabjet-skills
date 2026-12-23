@@ -5,7 +5,9 @@ description: Write or update the user's one-page brand brief (what they sell, wh
 
 # Brand brief
 
-The brief steers every post. BlabJet keeps the official copy on its **Brand brief** page (https://www.blabjet.com/app/brand); this skill helps the user write it.
+The brief steers every post, video and show feed. BlabJet keeps it on its **Brand brief** page (https://www.blabjet.com/app/brand).
+
+0. Read the current brief with `blabjet_get_brand_brief`. Only ask about fields that are empty or that the user wants to change.
 
 1. Ask, in one short message, for what is missing:
    - What you sell, in a sentence
@@ -16,4 +18,4 @@ The brief steers every post. BlabJet keeps the official copy on its **Brand brie
    - Your @handle and main link
 2. Write the brief in under 250 words, in these headings: Offer · Buyer · Action · Proof · Voice · Avoid · Links.
 3. Use only what the user said. Mark gaps as [ADD].
-4. Show it and ask them to paste it into BlabJet → Brand brief and press **Save brief**, so the web app, videos and show feeds use it too. Keep a copy in this conversation for the other skills.
+4. Show it and ask "Save this to BlabJet?" On yes, save it with `blabjet_save_brand_brief` (fields: audience, action, offer, stories, voice, wedge for a strong opinion, avoid, links). Only send fields the user gave you.
