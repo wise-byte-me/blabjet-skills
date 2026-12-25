@@ -19,7 +19,7 @@ The BlabJet MCP server is at `https://www.blabjet.com/mcp`. It takes your key in
 | Agent | How |
 | --- | --- |
 | Claude Code | `/plugin marketplace add wise-byte-me/blabjet-skills`, then `/plugin install blabjet-skills@blabjet-skills`. Set `BLABJET_API_KEY` in your shell first. |
-| Claude desktop or claude.ai | Settings → Connectors → Add custom connector → URL `https://www.blabjet.com/mcp`, header `blabjet-api-key: <your key>`. Then upload the `skills/` folders as skills. |
+| Claude desktop, claude.ai or the Claude phone app | Settings → Connectors → Add custom connector → URL `https://www.blabjet.com/mcp` → Add → **Connect**, sign in to BlabJet, pick a brand, press Allow. No key needed. Then upload the `skills/` folders as skills. |
 | ChatGPT | Settings → Connectors → Add an MCP server with the same URL and header. |
 | Cursor | Copy `.mcp.json` into your project's `.cursor/mcp.json` and set `BLABJET_API_KEY`. |
 | Gemini CLI | Add the server to `~/.gemini/settings.json` (`"httpUrl": "https://www.blabjet.com/mcp"`, header `blabjet-api-key`). `GEMINI.md` here gives it its instructions. |

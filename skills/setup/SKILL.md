@@ -7,7 +7,8 @@ description: Connect the agent to the user's BlabJet account and check it works.
 
 1. Call `blabjet_get_user`. If it works, say which plan the workspace is on and go to step 3.
 2. If it fails with a missing or wrong key:
-   - Tell the user to open BlabJet → **API & MCP**, press **Create key**, and add it to their agent's settings as the `blabjet-api-key` header for `https://www.blabjet.com/mcp` (see the Install table in README.md).
+   - In Claude (web, desktop or phone): Settings → Connectors → Add custom connector → `https://www.blabjet.com/mcp` → Connect, then sign in to BlabJet and press Allow. No key needed.
+   - In other agents: open BlabJet → **API & MCP**, press **Create key**, and add it as the `blabjet-api-key` header for `https://www.blabjet.com/mcp` (see the Install table in README.md).
    - Never ask them to paste the key into the chat. If they do, tell them to revoke it in API & MCP and make a new one.
 3. Call `blabjet_list_accounts` and list the connected accounts by network and name.
 4. If none are connected, send them to BlabJet → **Accounts** (https://www.blabjet.com/app/accounts) to connect them.
