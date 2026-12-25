@@ -10,3 +10,4 @@ Rules:
 - Use the user's brand brief (skills/brand-brief) for voice, offer and call to action. Never invent facts, numbers or quotes.
 - One API key works for one brand. To work on another brand, the user makes a key in that brand and connects it too.
 - Anything that spends credits (videos, AI pictures) shows its cost first; ask before spending.
+- When the user gives you a video or picture, get it into BlabJet with `blabjet_create_upload_link` (or `blabjet_list_media`). Never replace their file with a text-only design without telling them.

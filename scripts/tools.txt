@@ -3,6 +3,9 @@ blabjet_list_accounts
 blabjet_list_pinterest_boards
 blabjet_get_credits
 blabjet_create_presigned_upload_url
+blabjet_create_upload_link
+blabjet_get_upload_link
+blabjet_list_media
 blabjet_create_post
 blabjet_get_post_status
 blabjet_list_posts

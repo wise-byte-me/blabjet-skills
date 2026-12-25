@@ -8,7 +8,11 @@ description: Help with BlabJet videos: clips from a long video, editing a raw ta
 The agent can run the video studio directly. Every video is planned for free first, and credits are spent only when the user says yes to the cost.
 
 1. `blabjet_video_options` for the choices and prices; `blabjet_list_styles` for saved styles and the 22 Looks (ids like `look:comic`).
-2. Upload footage or a photo with `blabjet_create_presigned_upload_url`.
+2. Get the user's footage or photo into BlabJet:
+   - If they attached it in chat, call `blabjet_create_upload_link`, give them the link, and wait for them to say done. Then `blabjet_get_upload_link` gives the file's URL.
+   - If they already uploaded it in BlabJet, `blabjet_list_media` (type video) finds it.
+   - Only agents that can send raw bytes (scripts, Claude Code) use `blabjet_create_presigned_upload_url`.
+   - Never swap their video for a text-only design without saying so.
 3. `blabjet_create_video` with the kind:
    - `talking-head`: the user's own raw take (sourceUrl). BlabJet cuts pauses, fillers and retakes.
    - `clips`: a long video (sourceUrl) cut into short clips.
