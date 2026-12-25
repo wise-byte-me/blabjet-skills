@@ -50,6 +50,8 @@ blabjet_plan_times
 blabjet_list_styles
 blabjet_set_default_style
 blabjet_copy_video_style
+blabjet_list_voices
+blabjet_create_voice
 blabjet_video_options
 blabjet_list_videos
 blabjet_create_video

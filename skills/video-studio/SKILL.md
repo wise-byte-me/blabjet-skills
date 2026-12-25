@@ -18,7 +18,9 @@ The agent can run the video studio directly. Every video is planned for free fir
    - `clips`: a long video (sourceUrl) cut into short clips.
    - `faceless`: a topic; BlabJet writes, voices and illustrates it.
    - `avatar`: a photo of the user (sourceUrl) plus a topic or exact script. Set `consent: true` only after the user confirms the photo is them or they have permission.
-   Add `styleId` to use a saved style.
+   Add `styleId` to use a saved style, and `voice` (a `my:` value from `blabjet_list_voices`) to use one of the user's own voices. With no voice, their default voice is used.
+
+**Their own voice.** To copy the user's voice, ask for a recording of them talking (30 to 60 seconds, quiet room) through `blabjet_create_upload_link`, confirm it's their own voice, tell them the credit cost from `blabjet_list_voices`, then call `blabjet_create_voice` with consent true. Never copy anyone else's voice without that person's permission.
 4. Poll `blabjet_get_video` every 15 seconds until status is `review`. Show the plan and the `cost` in credits, and ask "Make it for N credits?"
 5. On yes, `blabjet_make_video`, then poll until `done` and share the link. If the quality check failed, say what it found.
 6. `blabjet_translate_video` (a finished video and a language) makes a translated copy; it also stops at review with a cost.
